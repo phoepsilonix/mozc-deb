@@ -296,7 +296,7 @@ index 0000000..20dd8a5
 +    ],
 +)
 diff --git a/src/MODULE.bazel b/src/MODULE.bazel
-index bd261c6..100cad4 100644
+index b01dcce..7dae42c 100644
 --- a/src/MODULE.bazel
 +++ b/src/MODULE.bazel
 @@ -231,6 +231,23 @@ pkg_config_repository(
@@ -324,7 +324,7 @@ index bd261c6..100cad4 100644
  pkg_config_repository(
      name = "qt_linux",
 diff --git a/src/session/BUILD.bazel b/src/session/BUILD.bazel
-index bb04bc5..a9580a5 100644
+index 1f209d9..74d64ae 100644
 --- a/src/session/BUILD.bazel
 +++ b/src/session/BUILD.bazel
 @@ -159,6 +159,7 @@ mozc_cc_library(
@@ -335,7 +335,7 @@ index bb04bc5..a9580a5 100644
      ],
      deps = [
          ":keymap",
-@@ -355,6 +356,7 @@ mozc_cc_library(
+@@ -354,6 +355,7 @@ mozc_cc_library(
      hdrs = ["key_info_util.h"],
      visibility = [
          "//client:__pkg__",
