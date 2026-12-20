@@ -324,7 +324,7 @@ index 394af59..2053d88 100644
  pkg_config_repository(
      name = "qt_linux",
 diff --git a/src/session/BUILD.bazel b/src/session/BUILD.bazel
-index 1f209d9..74d64ae 100644
+index 03f0014..a5bfbfe 100644
 --- a/src/session/BUILD.bazel
 +++ b/src/session/BUILD.bazel
 @@ -159,6 +159,7 @@ mozc_cc_library(
