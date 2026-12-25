@@ -296,7 +296,7 @@ index 0000000..20dd8a5
 +    ],
 +)
 diff --git a/src/MODULE.bazel b/src/MODULE.bazel
-index 394af59..2053d88 100644
+index 83f1c20..6af3f99 100644
 --- a/src/MODULE.bazel
 +++ b/src/MODULE.bazel
 @@ -248,6 +248,23 @@ pkg_config_repository(
